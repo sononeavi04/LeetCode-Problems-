@@ -1,38 +1,30 @@
-# LeetCode Problem Solving
+# LeetCode Solutions
 
-A dedicated space for organizing LeetCode solutions and tracking problem-solving practice.
+A growing collection of LeetCode solutions, organized by problem number and title.
 
-## Repository status
+## Solutions
 
-This repository is ready for solutions; no problem files have been added yet.
+| # | Problem | Difficulty | Language | Solution |
+| --- | --- | --- | --- | --- |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | C | [0009-palindrome-number.c](solutions/0009-palindrome-number.c) |
 
-## Organization
+## Approach
 
-As solutions are added, group them by topic and give each file a descriptive problem name:
+**Palindrome Number:** Reverse the digits of the non-negative integer and compare the reversed value with the original. Negative values return `false`.
+
+- **Time:** O(log₁₀ n)
+- **Extra space:** O(1)
+
+Solutions are written for the LeetCode function signature. The problem statement and test harness are provided by LeetCode.
+
+## Repository structure
 
 ```text
-problems/
-├── arrays/
-├── strings/
-├── linked-lists/
-├── trees/
-├── graphs/
-└── dynamic-programming/
+solutions/
+└── 0009-palindrome-number.c
 ```
 
-A solution entry should identify the LeetCode problem, difficulty, approach, and time and space complexity.
-
-## Solution index
-
-| Problem | Topic | Difficulty | Solution |
-| --- | --- | --- | --- |
-| _Add entries as solutions are committed._ |  |  |  |
-
-## Goals
-
-- Keep solutions readable and focused on one problem.
-- Record the key algorithm and complexity.
-- Add test cases or examples when useful.
+New solutions use the format `<number>-<problem-title>.<extension>` and should be added to the table above.
 
 ---
 
